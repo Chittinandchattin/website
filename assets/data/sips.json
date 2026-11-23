@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-16T20:50:09Z",
-  "count": 46,
+  "updated": "2026-11-23T22:28:32Z",
+  "count": 47,
   "sips": [
     {
       "episodeNumber": 1,
@@ -1392,6 +1392,34 @@
       "pairedFood": "",
       "vessel": "",
       "sourceExcerpt": "ghts! Our Sips of the Week come from Phalcha Coffee, where we try a little flight and M gives us some of the backstory behind this coffee",
+      "sources": [
+        "rss"
+      ],
+      "transcriptPath": "",
+      "completeness": "full",
+      "needsListen": false,
+      "manualNotes": ""
+    },
+    {
+      "episodeNumber": 47,
+      "title": "Thanksgiving Lore",
+      "published": "Thu, 19 Nov 2026 22:22:27 GMT",
+      "link": "https://podcasters.spotify.com/pod/show/sydney-lashae-waddle/episodes/Thanksgiving-Lore-e3smuqr",
+      "audioUrl": "https://anchor.fm/s/10d11a464/podcast/play/129775899/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-19%2F437178624-44100-2-17da3850bd4d58.mp3",
+      "duration": "00:46:46",
+      "displayName": "a yummy apple cider with some brown sugar syrup as wells We go…",
+      "description": "sips of the week were a yummy apple cider with some brown sugar syrup as wells We go through a little journey through the pathway of a President. Fun fact: this is a free national park! We see the fresh spring where they got water from when Abraham Lincoln was a small child and we go in First Lincoln Memorial, where they've preserved his home he was born in. While we're admiring this beautiful land, nature, and historic log cabins around, Syd teaches us a little about the \"true\" history behind Thanksgiving and not just the fake, happy hunky dory story we were told as kids. As we stroll through the park, M tells us a little more about Un-Thanksgiving and the Day of Mourning",
+      "descriptionHtml": "",
+      "name": "a yummy apple cider with some brown sugar syrup as wells We go through a little journey through the pathway of a President",
+      "hosts": [],
+      "ingredients": [
+        "syrup"
+      ],
+      "method": "",
+      "notes": "",
+      "pairedFood": "",
+      "vessel": "",
+      "sourceExcerpt": "ucky. Our sips of the week were a yummy apple cider with some brown sugar syrup as wells We go through a little journey through the pathway of a President",
       "sources": [
         "rss"
       ],
