@@ -1,6 +1,6 @@
 CHITTIN' AND CHATTIN' - SIPS OF THE WEEK
-Updated: 2026-11-23T22:28:32Z
-Episodes: 47
+Updated: 2026-11-30T23:56:47Z
+Episodes: 48
 
 ============================================================
 
@@ -544,5 +544,14 @@ Description: sips of the week were a yummy apple cider with some brown sugar syr
 Ingredients: syrup
 Status: full
 Link: https://podcasters.spotify.com/pod/show/sydney-lashae-waddle/episodes/Thanksgiving-Lore-e3smuqr
+
+------------------------------------------------------------
+
+EPISODE 48: Cannibles-Giving
+Published: Wed, 25 Nov 2026 04:11:07 GMT
+
+Sip: (unknown)
+Status: blank - needs listen
+Link: https://podcasters.spotify.com/pod/show/sydney-lashae-waddle/episodes/Cannibles-Giving-e3svpja
 
 ------------------------------------------------------------
